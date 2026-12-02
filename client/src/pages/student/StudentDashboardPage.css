@@ -1,0 +1,364 @@
+.welcome-banner {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-orange);
+  border-radius: var(--radius-xl);
+  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-xs);
+}
+
+.welcome-pill {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-orange-soft);
+  color: var(--color-orange);
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.welcome-banner-text h1 {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--color-near-black);
+}
+
+.welcome-banner-text p {
+  margin-top: 6px;
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+}
+
+.welcome-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Three Aligned Application Tracker Sections */
+.tracker-three-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tracker-sections-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tracker-sections-header h2 {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.tracker-sections-header p {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  margin-top: 2px;
+}
+
+.tracker-buckets-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+  align-items: stretch;
+}
+
+.tracker-bucket-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  height: 100%;
+}
+
+.tracker-bucket-applied {
+  border-top: 4px solid #0284C7;
+}
+
+.tracker-bucket-pending {
+  border-top: 4px solid #4F46E5;
+}
+
+.tracker-bucket-waiting {
+  border-top: 4px solid #D97706;
+}
+
+.tracker-bucket-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 54px;
+}
+
+.tracker-bucket-title-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  min-width: 0;
+}
+
+.tracker-bucket-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bucket-icon-applied {
+  background-color: #E0F2FE;
+  color: #0284C7;
+}
+
+.bucket-icon-pending {
+  background-color: #EEF2FF;
+  color: #4F46E5;
+}
+
+.bucket-icon-waiting {
+  background-color: #FEF3C7;
+  color: #B45309;
+}
+
+.tracker-count-pill {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 9px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-beige-soft);
+  color: var(--color-near-black);
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tracker-bucket-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.tracker-bucket-footer {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+}
+
+.tracker-list-item {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.tracker-item-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* Interview Section Color Theme (Teal) */
+.theme-interview-card {
+  border-top: 4px solid #0D9488;
+}
+
+.dashboard-date-box {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-orange-soft);
+  border: 1px solid var(--color-orange-border);
+  color: var(--color-orange);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 1.1;
+}
+
+.dashboard-date-teal {
+  background-color: #CCFBF1;
+  border-color: #99F6E4;
+  color: #0F766E;
+}
+
+.date-box-month {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+}
+
+.date-box-day {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.highlight-rel {
+  color: var(--color-orange);
+  font-weight: 600;
+}
+
+.highlight-teal {
+  color: #0F766E;
+  font-weight: 600;
+}
+
+/* Colourful Flat 2-D Puzzles Spotlight Section */
+.dashboard-puzzles-spotlight {
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  background-color: #F5F3FF;
+  border: 2px solid #A78BFA;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.spotlight-left {
+  flex: 1 1 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.spotlight-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  background-color: #7C3AED;
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.spotlight-left h2 {
+  font-size: 1.35rem;
+  color: #1E1B4B;
+}
+
+.spotlight-left p {
+  font-size: 0.9375rem;
+  color: #3730A3;
+  max-width: 640px;
+}
+
+.spotlight-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.spotlight-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.chip-violet {
+  background-color: #EDE9FE;
+  color: #6D28D9;
+  border: 1px solid #DDD6FE;
+}
+
+.chip-amber {
+  background-color: #FEF3C7;
+  color: #B45309;
+  border: 1px solid #FDE68A;
+}
+
+.chip-cyan {
+  background-color: #CFFAFE;
+  color: #0E7490;
+  border: 1px solid #A5F3FC;
+}
+
+.spotlight-cta-btn {
+  background-color: #7C3AED !important;
+  color: #FFFFFF !important;
+}
+
+.spotlight-cta-btn:hover {
+  background-color: #6D28D9 !important;
+}
+
+.backend-link-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  background-color: var(--color-surface-subtle);
+}
+
+.backend-link-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+  flex-wrap: wrap;
+}
+
+.backend-link-info code {
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-beige-soft);
+  color: var(--color-near-black);
+  font-size: 0.84rem;
+}
+
+.backend-link-icon {
+  color: var(--color-orange);
+  flex-shrink: 0;
+}
+
+@media (max-width: 1200px) {
+  .tracker-buckets-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .welcome-banner,
+  .dashboard-puzzles-spotlight {
+    padding: 18px;
+  }
+
+  .welcome-banner-text h1 {
+    font-size: 1.32rem;
+  }
+}

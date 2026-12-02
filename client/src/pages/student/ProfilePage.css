@@ -1,0 +1,144 @@
+.profile-hero-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.profile-hero-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.profile-hero-avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background-color: var(--color-orange);
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-hero-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.profile-hero-title-row h1 {
+  font-size: 1.4rem;
+}
+
+.profile-hero-sub {
+  margin-top: 4px;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+.profile-nav-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  align-self: flex-start;
+  flex-wrap: wrap;
+}
+
+.profile-nav-tab {
+  height: 38px;
+  padding: 0 14px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.profile-nav-tab:hover {
+  background-color: var(--color-beige-soft);
+  color: var(--color-near-black);
+}
+
+.profile-nav-tab.active {
+  background-color: var(--color-orange);
+  color: var(--color-white);
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.profile-side-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.puzzle-callout-card {
+  background-color: var(--color-orange-soft);
+  border-color: var(--color-orange-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.puzzle-callout-body {
+  flex: 1 1 200px;
+}
+
+.puzzle-callout-body h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-near-black);
+}
+
+.puzzle-callout-body p {
+  margin-top: 4px;
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+.security-single-card {
+  max-width: 640px;
+}
+
+@media (max-width: 1023px) {
+  .profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

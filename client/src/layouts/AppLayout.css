@@ -1,0 +1,172 @@
+.app-layout {
+  /* Basic React Project Theme & System Font Stack (Login page unaffected) */
+  --font-heading: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+
+  --color-bg: #F3F4F6;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F9FAFB;
+  --color-border: #D1D5DB;
+  --color-border-strong: #D1D5DB;
+  --color-near-black: #111827;
+  --color-text: #111827;
+  --color-text-secondary: #374151;
+  --color-muted: #6B7280;
+
+  --color-orange: #2563EB;
+  --color-orange-hover: #1D4ED8;
+  --color-orange-soft: #EFF6FF;
+  --color-orange-border: #BFDBFE;
+  --color-beige: #E5E7EB;
+  --color-beige-soft: #F3F4F6;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 8px;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  padding-top: var(--topbar-height);
+}
+
+.app-layout h1,
+.app-layout h2,
+.app-layout h3,
+.app-layout h4,
+.app-layout h5,
+.app-layout h6 {
+  font-family: var(--font-heading);
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.app-layout .card,
+.app-layout .stat-card,
+.app-layout .app-card,
+.app-layout .table-wrapper,
+.app-layout .search-filter-bar,
+.app-layout .welcome-banner,
+.app-layout .puzzles-card,
+.app-layout .puzzles-page-banner,
+.app-layout .dashboard-puzzles-spotlight,
+.app-layout .mock-stage-panel {
+  border-width: 1px;
+  border-color: #D1D5DB;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.app-layout .puzzles-card,
+.app-layout .puzzles-page-banner,
+.app-layout .dashboard-puzzles-spotlight,
+.app-layout .mock-stage-panel,
+.app-layout .matiks-arena {
+  background: #FFFFFF;
+}
+
+.app-layout .welcome-banner,
+.app-layout .tracker-bucket-applied,
+.app-layout .tracker-bucket-pending,
+.app-layout .tracker-bucket-waiting,
+.app-layout .theme-interview-card,
+.app-layout .mock-questions-panel,
+.app-layout .mock-stage-panel,
+.app-layout .puzzles-card,
+.app-layout .calendar-toolbar,
+.app-layout .schedule-policy-card,
+.app-layout .doc-card-resume {
+  border-top-width: 1px;
+  border-left-width: 1px;
+  border-color: #D1D5DB;
+}
+
+/* Basic White React Header Bar */
+.app-layout .topbar {
+  background-color: #FFFFFF;
+  color: #111827;
+  border-bottom: 1px solid #D1D5DB;
+}
+
+.app-layout .topbar-brand-name {
+  color: #111827;
+  font-weight: 700;
+}
+
+.app-layout .topbar-brand-role {
+  background-color: #EFF6FF;
+  border-color: #BFDBFE;
+  color: #1D4ED8;
+}
+
+.app-layout .topbar-divider {
+  background-color: #D1D5DB;
+}
+
+.app-layout .topbar-title {
+  color: #4B5563;
+}
+
+.app-layout .topbar-menu-btn,
+.app-layout .topbar-icon-btn,
+.app-layout .topbar-profile-btn {
+  background-color: #F9FAFB;
+  border-color: #D1D5DB;
+  color: #111827;
+}
+
+.app-layout .topbar-menu-btn:hover,
+.app-layout .topbar-icon-btn:hover,
+.app-layout .topbar-profile-btn:hover {
+  background-color: #F3F4F6;
+}
+
+.app-layout .topbar-profile-name {
+  color: #111827;
+}
+
+.app-layout .topbar-profile-role,
+.app-layout .topbar-chevron {
+  color: #6B7280;
+}
+
+.app-layout .topbar-notif-badge {
+  border-color: #FFFFFF;
+}
+
+.app-main-wrapper {
+  flex: 1;
+  min-width: 0;
+  margin-left: var(--sidebar-width);
+  display: flex;
+  flex-direction: column;
+  transition: margin-left var(--transition-base);
+}
+
+.app-main-wrapper.sidebar-is-collapsed {
+  margin-left: var(--sidebar-collapsed-width);
+}
+
+.app-main-content {
+  flex: 1;
+  padding: var(--space-6);
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  .app-main-wrapper,
+  .app-main-wrapper.sidebar-is-collapsed {
+    margin-left: 0;
+  }
+
+  .app-main-content {
+    padding: var(--space-4);
+  }
+}

@@ -1,0 +1,133 @@
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.form-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-near-black);
+}
+
+.form-required {
+  color: var(--color-orange);
+}
+
+.input-control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.form-input {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 13px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-near-black);
+  font-size: 0.875rem;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.form-input::placeholder {
+  color: #a39a93;
+}
+
+.form-input:hover:not(:disabled) {
+  border-color: var(--color-coffee-light);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-orange);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.16);
+}
+
+.form-input:disabled {
+  background-color: var(--color-surface-subtle);
+  color: var(--color-muted);
+  cursor: not-allowed;
+}
+
+.form-input.has-left-icon {
+  padding-left: 38px;
+}
+
+.form-input.has-right-icon {
+  padding-right: 40px;
+}
+
+.input-icon-left {
+  position: absolute;
+  left: 12px;
+  color: var(--color-muted);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--color-muted);
+  border-radius: var(--radius-sm);
+}
+
+.password-toggle-btn:hover {
+  color: var(--color-near-black);
+  background-color: var(--color-beige-soft);
+}
+
+.form-select {
+  cursor: pointer;
+}
+
+.form-textarea {
+  min-height: 92px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.input-control-error .form-input,
+.input-error-border {
+  border-color: var(--color-danger);
+}
+
+.input-control-error .form-input:focus,
+.input-error-border:focus {
+  box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.14);
+}
+
+.form-error {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-danger);
+}
+
+.form-hint {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
+@media (max-width: 767px) {
+  .form-input {
+    min-height: 44px;
+    font-size: 16px;
+  }
+}
+

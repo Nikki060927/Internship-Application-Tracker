@@ -1,0 +1,46 @@
+.table-company-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.table-role-link {
+  font-weight: 600;
+  color: var(--color-near-black);
+}
+
+.table-role-link:hover {
+  color: var(--color-orange);
+}
+
+.table-company-sub {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--color-muted);
+}
+
+.table-company-sub a:hover {
+  color: var(--color-orange);
+}
+
+.table-status-select {
+  height: 34px;
+  padding: 0 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-white);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-near-black);
+  cursor: pointer;
+}
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+

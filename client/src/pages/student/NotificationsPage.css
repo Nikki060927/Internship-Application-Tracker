@@ -1,0 +1,77 @@
+.schedule-policy-card {
+  background-color: #FFF1F2;
+  border-color: #FECDD3;
+  border-left: 4px solid #E11D48;
+}
+
+.schedule-policy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.schedule-policy-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.policy-icon-wrap {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-orange-soft);
+  color: var(--color-orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.schedule-policy-block h3 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.schedule-policy-block p {
+  margin-top: 3px;
+  font-size: 0.835rem;
+  color: var(--color-text-secondary);
+}
+
+.notif-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.notif-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.notif-section-header h2 {
+  font-size: 1.0625rem;
+}
+
+.notif-history-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.notif-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 767px) {
+  .schedule-policy-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+

@@ -1,0 +1,116 @@
+.cal-event-card {
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-coffee);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cal-event-type-interview {
+  border-left-color: var(--color-orange);
+}
+
+.cal-event-type-assessment {
+  border-left-color: var(--color-warning);
+}
+
+.cal-event-type-deadline {
+  border-left-color: var(--color-danger);
+}
+
+.cal-event-type-round {
+  border-left-color: var(--color-coffee);
+}
+
+.cal-event-type-reminder {
+  border-left-color: var(--color-muted);
+}
+
+.cal-event-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cal-event-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.cal-event-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--color-near-black);
+  margin-top: 2px;
+}
+
+.cal-event-sub {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-coffee);
+}
+
+.cal-event-notes {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+}
+
+.cal-event-footer {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cal-event-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-orange);
+}
+
+.cal-event-link:hover {
+  text-decoration: underline;
+}
+
+.cal-reminder-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cal-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  color: var(--color-text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.cal-action-btn:hover {
+  background-color: var(--color-beige-soft);
+  color: var(--color-near-black);
+}
+
+.cal-action-danger:hover {
+  background-color: var(--color-danger-bg);
+  border-color: var(--color-danger-border);
+  color: var(--color-danger);
+}
+

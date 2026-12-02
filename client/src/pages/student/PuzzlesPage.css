@@ -1,0 +1,68 @@
+.puzzles-page-banner {
+  border-radius: var(--radius-xl);
+  padding: 24px 28px;
+  background: linear-gradient(135deg, #EDE9FE 0%, #CFFAFE 55%, #FEF3C7 100%);
+  border: 2px solid #C4B5FD;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.puzzles-banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 660px;
+}
+
+.puzzles-banner-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  background-color: #7C3AED;
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.puzzles-banner-copy h1 {
+  font-size: 1.65rem;
+  color: #1E1B4B;
+}
+
+.puzzles-banner-copy p {
+  font-size: 0.95rem;
+  color: #3730A3;
+}
+
+.puzzles-banner-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: var(--radius-xl);
+  background-color: #FFFFFF;
+  border: 2px solid #DDD6FE;
+  color: #7C3AED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 767px) {
+  .puzzles-page-banner {
+    padding: 18px;
+  }
+
+  .puzzles-banner-icon {
+    display: none;
+  }
+}
+
